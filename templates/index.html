@@ -1,0 +1,98 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Resume Classifier</title>
+</head>
+<body style="font-family: Arial; margin: 50px;">
+  <h2>Smart Resume Classifier (AI/ML)</h2>
+  <form method="POST">
+    <textarea name="resume_text" rows="10" cols="80" placeholder="Paste resume text here..."></textarea><br><br>
+    <button type="submit">Classify Resume</button>
+  </form>
+
+  {% if prediction %}
+    <h3>Predicted Role: {{ prediction }}</h3>
+  {% endif %}
+</body>
+</html> -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Resume Classifier</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+  <div class="bg-white shadow-xl rounded-2xl p-10 w-full max-w-3xl">
+    <h2 class="text-3xl font-bold text-gray-800 text-center mb-6">📄 Smart Resume Classifier</h2>
+    <form method="POST" class="space-y-6">
+      <textarea 
+        name="resume_text" 
+        rows="10" 
+        class="w-full p-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none text-gray-700"
+        placeholder="Paste your resume or job description here..."></textarea>
+      
+      <div class="flex justify-center">
+        <button type="submit" 
+          class="bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700 transition shadow-md">
+          🔍 Classify Resume
+        </button>
+      </div>
+    </form>
+
+    {% if prediction %}
+      <div class="mt-8 text-center">
+        <h3 class="text-xl font-semibold text-green-600">✅ Predicted Role: {{ prediction }}</h3>
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Resume Classifier</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 flex items-center justify-center min-h-screen">
+  <div class="bg-white shadow-xl rounded-2xl p-10 w-full max-w-3xl">
+    <h2 class="text-3xl font-bold text-gray-800 text-center mb-6">📄 Smart Resume Classifier</h2>
+    <form method="POST" enctype="multipart/form-data" class="space-y-6">
+      
+      <!-- Resume Textarea -->
+      <textarea 
+        name="resume_text" 
+        rows="8" 
+        class="w-full p-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none text-gray-700"
+        placeholder="Paste your resume text here OR upload a file..."></textarea>
+      
+      <!-- File Upload -->
+      <div class="flex flex-col items-center space-y-2">
+        <label class="block text-gray-600 font-medium">Upload Resume (PDF or DOCX)</label>
+        <input type="file" name="resume_file" 
+          accept=".pdf,.docx"
+          class="block w-full text-gray-700 border border-gray-300 rounded-xl cursor-pointer focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <!-- Submit Button -->
+      <div class="flex justify-center">
+        <button type="submit" 
+          class="bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700 transition shadow-md">
+          🔍 Classify Resume
+        </button>
+      </div>
+    </form>
+
+    {% if prediction %}
+      <div class="mt-8 text-center">
+        <h3 class="text-xl font-semibold text-green-600">✅ Predicted Role: {{ prediction }}</h3>
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>
+
